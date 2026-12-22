@@ -14,6 +14,4 @@ My research interests lie at the intersection of **machine learning** and **reco
 
 Previously, I was a project assistant in the Digital Audio Processing Lab at IIT Bombay with Prof. Preeti Rao, where I evaluated neural bandwidth-restoration models for archival music recordings. Before that, I was a research intern at the National Technical Research Organisation (NTRO), working on hyperspectral and satellite image analysis. I received my B.Tech in Electronics and Telecommunication Engineering, with Honours in Artificial Intelligence and Machine Learning, from Dwarkadas J. Sanghvi College of Engineering, Mumbai, in 2026.
 
-**I am currently applying to graduate programs for Fall 2027.**
-
 {% include recent_news.md %}

@@ -9,11 +9,19 @@ redirect_from:
 
 {% include base_path %}
 
+<style>
+  .cv-pdf-link { color: #2563eb; text-decoration: underline; }
+  html[data-theme="dark"] .cv-pdf-link { color: #60a5fa; }
+</style>
+
+<!-- Replace PATH_TO_CV.pdf with your PDF's path, e.g. /files/your_cv.pdf -->
+<a class="cv-pdf-link" href="C:\Users\Adit Shah\Downloads\CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+
 Education
 ======
 * **B.Tech in Electronics and Telecommunication Engineering**, with Honours in Artificial Intelligence and Machine Learning, 2022–2026
   * Dwarkadas J. Sanghvi College of Engineering, Mumbai
-  * CGPA: 9.16 / 10
+  * CGPA: 9.16 / 10 (Rank 7 / 211)
   * Relevant coursework: Computer Architecture, Digital System Design, VLSI, Signals and Systems, Image Processing, Mobile Communication Systems, Computer Networks, Data Structures and Algorithms
 
 Research Experience
@@ -53,9 +61,9 @@ Projects
 
 Technical Skills
 ======
-* **Languages:** C++, C, Python, MATLAB, Verilog, Java, Assembly, Dart
-* **ML frameworks:** PyTorch, Keras, MATLAB Deep Network Designer
-* **Hardware and tools:** Vivado, Vitis HLS, hls4ml, Altium Designer, Linux, Git, Flutter
+* **Programming:** C, C++, Python, MATLAB, Verilog HDL, LaTeX
+* **Tools:** Xilinx Vitis HLS, Xilinx Vivado Design Suite, hls4ml, Altium Designer, Git, Linux
+* **Machine learning frameworks:** PyTorch, PyTorch Lightning, MATLAB Deep Network Designer, TensorFlow, Keras
 
 Leadership
 ======
