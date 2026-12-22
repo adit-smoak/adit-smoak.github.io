@@ -14,8 +14,8 @@ redirect_from:
   html[data-theme="dark"] .cv-pdf-link { color: #60a5fa; }
 </style>
 
-<!-- Replace PATH_TO_CV.pdf with your PDF's path, e.g. /files/your_cv.pdf -->
-<a class="cv-pdf-link" href="C:\Users\Adit Shah\Downloads\CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+<!-- PDF lives in files/ in this repo; replace files/CV.pdf to update it -->
+<a class="cv-pdf-link" href="{{ base_path }}/files/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
 
 Education
 ======
